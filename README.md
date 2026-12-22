@@ -4,7 +4,19 @@ Completed as part of an online internship
 Grouping customers by age, income and buying behaviour so that marketing can target each group differently.
 
 ## Dataset
-`customer_segmentation.csv`: 2,240 customers, 29 columns (demographics, spending, purchase channels, campaign responses). 24 rows with missing income are dropped.
+
+Source: Kaggle
+
+Dataset: Customer Segmentation : Clustering
+
+Author: Vishakh Dapat
+
+Link: https://www.kaggle.com/datasets/vishakhdapat/customer-segmentation-clustering
+
+The dataset is publicly available on Kaggle.
+All preprocessing, exploratory data analysis,
+feature engineering and clustering were performed
+as part of this project.
 
 ## Method
 1. Cleaning and feature engineering (age, total children, total spending, campaign acceptance)
